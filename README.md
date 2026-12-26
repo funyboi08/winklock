@@ -1,9 +1,9 @@
 <p align="center"><img src="docs/images/icon.png" width="120" alt="Winklock icon: a winking padlock"></p>
 <h1 align="center">Winklock</h1>
 <p align="center">Tap the face icon, wink, and your MacBook unlocks.</p>
-<p align="center"><a href="docs/winklock-demo.mp4"><img src="docs/images/demo.gif" width="720" alt="A MacBook lock screen. A face icon under the notch is clicked, two green rings spin, the words Wink to unlock appear, then a tick, and the desktop opens"></a></p>
+<p align="center"><img src="docs/images/demo.gif" width="720" alt="A MacBook lock screen. A face icon under the notch is clicked, two green rings spin, the words Wink to unlock appear, then a tick, and the desktop opens"></p>
 
-<p align="center"><a href="docs/winklock-demo.mp4"><b>Watch the video with sound</b></a> · <a href="../../releases/latest"><b>Download for Mac</b></a> · <a href="CHANGELOG.md">What's new</a> · <a href="LICENSE">Apache 2.0 licence</a></p>
+<p align="center"><a href="../../releases/latest"><b>Download for Mac</b></a> · <a href="#video">Video</a> · <a href="CHANGELOG.md">What's new</a> · <a href="LICENSE">Apache 2.0 licence</a></p>
 
 Winklock is a tiny, free and open source menu bar app that unlocks your Mac with your face.
 
@@ -28,6 +28,12 @@ curl -fsSL https://raw.githubusercontent.com/funyboi08/winklock/main/scripts/ins
 > [!IMPORTANT]
 > Winklock is a convenience, not a replacement for Touch ID. A MacBook camera has no depth sensor, so a good
 > **video** of you could fool it. Do not rely on it to protect a Mac that someone may target.
+
+## Video
+
+Turn the sound on. The screen in it is drawn, and the animations and sounds are the real ones of the app.
+
+https://github.com/user-attachments/assets/4e027fc7-f98d-4a77-a024-0516e3d5c4d0
 
 ## Pictures
 
